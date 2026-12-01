@@ -589,7 +589,7 @@ const scholarshipData = window.scholarshipData = {
     "owwa_education": {
         "name": "Education for Development Scholarship Program (EDSP)",
         "organization": "Overseas Workers Welfare Administration (OWWA)",
-        "category": "Government Scholarship",
+        "category": "Private Scholarship",
         "status": "Inactive",
         "description": "A scholarship program that provides financial assistance to qualified dependents of active OWWA members who wish to pursue higher education in the Philippines.",
         "overview": {
@@ -865,7 +865,7 @@ const scholarshipData = window.scholarshipData = {
     "sm_college": {
         "name": "SM College Scholarship Program",
         "organization": "SM Foundation, Inc.",
-        "category": "Corporate Scholarship",
+        "category": "Private Scholarship",
         "status": "Closed",
         "description": "A scholarship program providing educational assistance and development opportunities to qualified incoming college freshmen from eligible public and private schools.",
         "overview": {
